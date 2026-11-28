@@ -1,0 +1,223 @@
+{
+  "settings": {
+    "siteTitle": "Murad Hossen Raju | Environmental Researcher",
+    "showPhone": false,
+    "newsLimit": 6
+  },
+  "profile": {
+    "name": "Murad Hossen Raju",
+    "role": "Environmental Researcher",
+    "headline": "Murad Hossen Raju is an environmental researcher studying how *microplastics* and *trace elements* reach people through coastal water and food in Bangladesh.",
+    "status": "Seeking a graduate research position for Fall 2027",
+    "current": [
+      { "label": "Study", "value": "MSc in Environmental Science, NSTU" },
+      { "label": "Lab", "value": "Research Assistant, M. A. Salam Research Group" },
+      { "label": "Project", "value": "Research Assistant, CATA-Earth (Erasmus+)" },
+      { "label": "Based in", "value": "Noakhali, Bangladesh" }
+    ],
+    "about": [
+      "I am an MSc student in Environmental Science at Noakhali Science and Technology University (NSTU), Bangladesh. I completed my BSc (Honours) in Environmental Science and Disaster Management at NSTU in 2026 with a CGPA of 3.62/4.00.",
+      "My work combines laboratory analysis (microplastic isolation, ATR-FTIR, ICP-MS) with probabilistic exposure modelling and machine learning. I build Monte Carlo intake models with Sobol sensitivity analysis, and I use ensemble classifiers with SHAP explanations for polymer identification and source apportionment.",
+      "Through the Erasmus+ CATA-Earth project I also work on planetary health in climate vulnerable coastal communities, linking salinity and drinking water quality to household health in Hatiya, Noakhali."
+    ],
+    "affiliation": "Department of Environmental Science and Disaster Management, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+    "email": "murad0916@student.nstu.edu.bd",
+    "phone": "+880 1533 189597",
+    "orcid": "0009-0001-3673-7755",
+    "photo": "assets/portrait.jpg",
+    "photoAlt": "Portrait of Murad Hossen Raju",
+    "cv": "assets/Murad_Hossen_Raju_CV.pdf",
+    "links": [
+      { "label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=IqauJVEAAAAJ" },
+      { "label": "ORCID", "url": "https://orcid.org/0009-0001-3673-7755" },
+      { "label": "ResearchGate", "url": "https://www.researchgate.net/profile/Murad-Hossen-Raju" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/murad-hossen-raju/" },
+      { "label": "Facebook", "url": "https://www.facebook.com/murad.raju15" }
+    ]
+  },
+  "finding": {
+    "eyebrow": "From my BSc thesis",
+    "title": "The dominant dietary source of microplastics depends on the metric you use.",
+    "text": "I synthesised 15 primary studies covering 13 food matrices in Bangladesh and modelled dietary intake with a size-corrected Monte Carlo simulation. Counting particles and weighing them point to different foods.",
+    "views": [
+      { "label": "By particle count", "source": "Rice", "share": 55 },
+      { "label": "By mass", "source": "Leafy vegetables", "share": 67 }
+    ],
+    "facts": [
+      { "value": "15", "label": "primary studies" },
+      { "value": "13", "label": "food matrices" },
+      { "value": "60,000", "label": "Monte Carlo iterations" },
+      { "value": "3", "label": "metrics: count, mass, surface area" }
+    ],
+    "note": "Share of estimated dietary intake from the leading source. Supervisor: Dr. Mohammed Abdus Salam."
+  },
+  "interests": [
+    { "title": "Microplastics in coastal and estuarine systems", "text": "Occurrence, polymer composition and sources of microplastics in water, sediment and commercially important species of the northern Bay of Bengal." },
+    { "title": "Trace elements and food safety", "text": "Heavy metal and trace element contamination in soils, salt and food, assessed with pollution indices and the USEPA RAGS health risk framework." },
+    { "title": "Probabilistic exposure assessment", "text": "Monte Carlo estimated daily intake models, bootstrap uncertainty and Sobol global sensitivity analysis for dietary exposure." },
+    { "title": "Explainable machine learning", "text": "Random Forest, XGBoost and LightGBM pipelines with SHAP interpretation for particle classification and source apportionment." },
+    { "title": "Climate, health and livelihoods", "text": "Salinity, water quality and climate related health and livelihood impacts in coastal communities of deltaic Bangladesh." }
+  ],
+  "publications": [
+    {
+      "type": "article",
+      "year": "2026",
+      "authors": "Raju, M. H., and Ibnat, A.",
+      "title": "Spatio-temporal dynamics and explainable machine learning classification of microplastics in the eastern tropical Pacific: evidence from a decade-long (2008 to 2018) particle-level dataset",
+      "venue": "Marine Pollution Bulletin",
+      "details": "233, 120348",
+      "doi": "10.1016/j.marpolbul.2026.120348",
+      "url": "",
+      "tags": ["First author", "Corresponding author"],
+      "summary": "16,179 individually measured particles over 11 years, classified with explainable machine learning (SHAP)."
+    },
+    {
+      "type": "article",
+      "year": "2026",
+      "authors": "Hossain, M. K., Dev, T. K., Khanom, I., Akhter, A., Raju, M. H., Sarker, P. K., Riya, K. K., Arai, T., Paray, B. A., and Hossain, M. B.",
+      "title": "Trace element contamination and Monte Carlo simulation-based probabilistic risk assessment in refined and unrefined edible salts from a subtropical country",
+      "venue": "Frontiers in Sustainable Food Systems",
+      "details": "10, 2007726",
+      "doi": "10.3389/fsufs.2026.2007726",
+      "url": "",
+      "tags": ["Open access"],
+      "summary": ""
+    },
+    {
+      "type": "chapter",
+      "year": "2026",
+      "authors": "Bintu, F. A., Raju, M. H., and Ibnat, A.",
+      "title": "Near or far? Investigating the influence of hospital proximity on dengue patterns",
+      "venue": "In M. S. N. Islam (Ed.), Mitigation Measures for Environmental and Humanitarian Disasters. IGI Global Scientific Publishing",
+      "details": "Chapter 11, pp. 323-358",
+      "doi": "10.4018/979-8-2600-1368-7.ch011",
+      "url": "",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "type": "review",
+      "year": "2026",
+      "authors": "Anisuzzaman, M., Akhter, A., Raju, M. H., Kubra Riya, K., Banik, P., Arai, T., Paray, B. A., and Hossain, M. B.",
+      "title": "Microplastic contamination and PMF model based source apportionment in the commercially important mud crab: implications for ecological and human exposure risk",
+      "venue": "Environmental Science: Processes and Impacts (Royal Society of Chemistry)",
+      "details": "EM-ART-08-2026-000681",
+      "doi": "",
+      "url": "",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "type": "review",
+      "year": "2026",
+      "authors": "Salam, M. A., Shahrier, M., Raju, M. H., Akhter, A., Bhowmik, S., and Islam, M. R.",
+      "title": "Microplastics in Bangladesh commercial fish: quality-controlled baseline, polymer hazards, and exploratory morphological source inference",
+      "venue": "Journal of Hazardous Materials: Plastics",
+      "details": "HAZMP-D-26-00158",
+      "doi": "",
+      "url": "",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "type": "review",
+      "year": "2026",
+      "authors": "Akhter, A., Shahrier, M., Raju, M. H., Salam, M. A., Islam, M. R., Kalam, M. A., and Sarker, P. K.",
+      "title": "Morphological fingerprinting and hierarchical clustering for microplastic source apportionment in wheat based processed foods: a shape sufficient framework for resource limited food safety monitoring",
+      "venue": "Food Control",
+      "details": "FOODCONT-D-26-03958",
+      "doi": "",
+      "url": "",
+      "tags": [],
+      "summary": ""
+    },
+    {
+      "type": "conference",
+      "year": "2026",
+      "authors": "Shahrier, M., Raju, M. H., et al.",
+      "title": "When lawful effluent still fails the river: seasonal anoxia, assimilative capacity and the limits of concentration-based standards in Bangladesh",
+      "venue": "AGU26 Annual Meeting, San Francisco, CA. Session H23N: Frontiers in Water Quality: Processes, Patterns, and Scale III",
+      "details": "Poster, 8 December 2026. Abstract ID 2073456",
+      "doi": "",
+      "url": "",
+      "tags": ["Poster"],
+      "summary": ""
+    }
+  ],
+  "news": [
+    { "date": "Dec 2026", "text": "Presenting a poster at the AGU26 Annual Meeting in San Francisco on seasonal anoxia and the limits of effluent standards in Bangladesh.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "Nov 2026", "text": "Helped organise the International Symposium on Community-Driven Planetary Health Education in Dhaka (CATA-Earth, co-funded by the European Union), designing the booklet, banners and invitations and running the technical side of the sessions.", "url": "", "image": "assets/symposium-2026.jpg", "imageAlt": "Murad Hossen Raju at the International Symposium on Community-Driven Planetary Health Education" },
+    { "date": "Nov 2026", "text": "Book chapter on hospital proximity and dengue detection in Dhaka published by IGI Global (17 November).", "url": "https://doi.org/10.4018/979-8-2600-1368-7.ch011", "image": "", "imageAlt": "" },
+    { "date": "Nov 2026", "text": "Paper on trace elements in refined and unrefined edible salt published open access in Frontiers in Sustainable Food Systems.", "url": "https://doi.org/10.3389/fsufs.2026.2007726", "image": "", "imageAlt": "" },
+    { "date": "Oct 2026", "text": "Abstract accepted for an oral presentation at MICRO 2026 (Plastic Pollution from Macro to Nano), Cadiz, Spain.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "Sep 2026", "text": "Started the MSc in Environmental Science at NSTU.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "Sep 2026", "text": "First research article, on explainable machine learning classification of Pacific microplastics, published in Marine Pollution Bulletin.", "url": "https://doi.org/10.1016/j.marpolbul.2026.120348", "image": "", "imageAlt": "" },
+    { "date": "Aug 2026", "text": "Defended my BSc research project and graduated in Environmental Science and Disaster Management from NSTU.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "2026", "text": "Appointed a member of the NSTU Sustainability Committee, formed to advance the SDGs and the university's position in sustainability rankings.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "2025", "text": "Represented the Coastal Environment Network as President at the First National Coastal Convention, organised by PRAAN, with participants from 19 coastal districts.", "url": "", "image": "", "imageAlt": "" },
+    { "date": "2025", "text": "Took part in the CATA-Earth Training of Trainers on Planetary Health Education for Climate-Vulnerable Communities, led by Dr. George Downward of UMC Utrecht.", "url": "", "image": "", "imageAlt": "" }
+  ],
+  "writing": [
+    { "date": "Oct 2026", "title": "A ten-taka cup of tea, and a packaging problem policy has not caught up with", "text": "Single-serve milk powder sachets have spread to almost every roadside tea stall. Why multilayer sachets escape recycling and regulation, and what policymakers could do: phase them out, extended producer responsibility, and clear labelling of filled milk products.", "url": "https://www.linkedin.com/in/murad-hossen-raju/recent-activity/all/", "source": "LinkedIn" },
+    { "date": "2025", "title": "The night sky fades over NSTU as light pollution spreads across campus", "text": "Brighter lighting at NSTU, what it means for birds and the night sky, and simple fixes: downward-facing, warmer and timed lights.", "url": "https://www.linkedin.com/in/murad-hossen-raju/recent-activity/all/", "source": "LinkedIn" }
+  ],
+  "experience": [
+    {
+      "role": "Research Assistant",
+      "org": "M. A. Salam Research Group, NSTU",
+      "period": "Jul 2024 to Present",
+      "bullets": [
+        "Designing and running multi-phase studies on microplastic pollution in marine and estuarine ecosystems and its toxicological implications.",
+        "Building supervised and ensemble machine learning pipelines (Random Forest, XGBoost, LightGBM, SVM, KNN) for polymer identification, particle classification and source apportionment, with SHAP based interpretation.",
+        "Processing microscopic and ATR-FTIR spectroscopic data and performing spatial analysis in Python, R and ArcGIS.",
+        "Conducting probabilistic exposure assessment with Monte Carlo estimated daily intake modelling and Sobol global sensitivity analysis.",
+        "Preparing reproducible analysis codebases and figure pipelines for journal deposition."
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "org": "CATA-Earth Project (Erasmus+ CBHE 101128952), NSTU",
+      "period": "Apr 2025 to Dec 2026",
+      "bullets": [
+        "Catalysing Transformative Change in Planetary Health Education, co-funded by the European Union, with partners in the Netherlands, Spain, Indonesia and Bangladesh.",
+        "Conducting field data collection and coordinating research activities between NSTU and international partner institutions.",
+        "Collecting and analysing a coupled household survey, drinking water and soil dataset in Hatiya, Noakhali, linking salinity and water quality to community health outcomes.",
+        "Supporting the design of community driven planetary health course modules and MOOC learning materials."
+      ]
+    },
+    {
+      "role": "Intern",
+      "org": "Ranking and Strategic Development Cell, NSTU",
+      "period": "Oct 2025 to Mar 2026",
+      "bullets": [
+        "Supported institutional performance analysis for international university ranking submissions.",
+        "Compiled sustainability and research impact indicators for institutional assessment reports."
+      ]
+    }
+  ],
+  "education": [
+    { "degree": "MSc in Environmental Science", "institution": "Noakhali Science and Technology University", "period": "Sep 2026 to Present", "details": [] },
+    { "degree": "BSc (Honours) in Environmental Science and Disaster Management", "institution": "Noakhali Science and Technology University", "period": "Feb 2022 to Aug 2026", "details": ["CGPA 3.62 / 4.00", "Thesis: The Dominant Dietary Microplastic Source Depends on the Metric: A Probabilistic, Size Corrected, Multi Metric Assessment for Bangladesh", "Supervisor: Dr. Mohammed Abdus Salam"] },
+    { "degree": "Higher Secondary Certificate, Science", "institution": "Ideal College, Dhaka", "period": "2018 to 2021", "details": ["GPA 5.00 / 5.00"] },
+    { "degree": "Secondary School Certificate, Science", "institution": "Noakhali Zilla School", "period": "2016 to 2018", "details": ["GPA 5.00 / 5.00"] }
+  ],
+  "leadership": [
+    { "role": "President", "org": "Coastal Environment Network (CoEN), NSTU", "period": "Aug 2025 to Present", "note": "Leading a student environmental research and outreach organisation working on coastal environmental issues in Noakhali.", "url": "https://coen-nstu.com" },
+    { "role": "Member", "org": "Sustainability Committee, NSTU", "period": "2026 to Present", "note": "", "url": "" },
+    { "role": "Press and Publication Secretary", "org": "Coastal Environment Network (CoEN), NSTU", "period": "Mar 2024 to Aug 2025", "note": "", "url": "" },
+    { "role": "Head of Creative Art", "org": "NSTU Model United Nations Association", "period": "Sep 2024 to Present", "note": "", "url": "" },
+    { "role": "Director of Documentation", "org": "NSTU Model United Nations Association", "period": "Nov 2022 to Sep 2024", "note": "", "url": "" }
+  ],
+  "skills": [
+    { "group": "Programming", "items": ["Python", "R", "MATLAB", "SPSS"] },
+    { "group": "Machine learning", "items": ["Random Forest", "XGBoost", "LightGBM", "SVM", "KNN", "Multiple linear regression", "PCA and APCS", "k-means clustering", "SHAP explainability", "Model tuning and validation", "Synthetic data generation", "Deep learning basics"] },
+    { "group": "Statistics and modelling", "items": ["Regression and trend analysis", "Bootstrap confidence intervals", "Meta-analysis", "Monte Carlo simulation", "Sobol sensitivity analysis", "Kriging", "IDW", "Getis-Ord Gi*"] },
+    { "group": "Risk assessment", "items": ["USEPA RAGS framework", "Hazard quotient and hazard index", "Carcinogenic risk", "PLI, CF and Igeo", "Pollution and health risk indices"] },
+    { "group": "Laboratory", "items": ["Microplastic isolation and density separation", "Microscopy", "ATR-FTIR", "UV-Vis", "XRD", "SEM and EDS", "XPS", "TGA", "AAS", "ICP-MS", "QA/QC"] },
+    { "group": "GIS and software", "items": ["ArcGIS", "QGIS", "Google Earth Pro", "EPANET", "LaTeX", "Git", "WordPress", "Microsoft Office"] }
+  ],
+  "languages": [
+    { "name": "Bengali", "level": "Native" },
+    { "name": "English", "level": "Medium of instruction (BSc taught and examined in English)" }
+  ]
+}
