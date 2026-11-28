@@ -24,9 +24,9 @@
     "email": "murad0916@student.nstu.edu.bd",
     "phone": "+880 1533 189597",
     "orcid": "0009-0001-3673-7755",
-    "photo": "assets/portrait.jpg",
+    "photo": "portrait.jpg",
     "photoAlt": "Portrait of Murad Hossen Raju",
-    "cv": "assets/Murad_Hossen_Raju_CV.pdf",
+    "cv": "Murad_Hossen_Raju_CV.pdf",
     "links": [
       { "label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=IqauJVEAAAAJ" },
       { "label": "ORCID", "url": "https://orcid.org/0009-0001-3673-7755" },
@@ -146,7 +146,7 @@
   ],
   "news": [
     { "date": "Dec 2026", "text": "Presenting a poster at the AGU26 Annual Meeting in San Francisco on seasonal anoxia and the limits of effluent standards in Bangladesh.", "url": "", "image": "", "imageAlt": "" },
-    { "date": "Nov 2026", "text": "Helped organise the International Symposium on Community-Driven Planetary Health Education in Dhaka (CATA-Earth, co-funded by the European Union), designing the booklet, banners and invitations and running the technical side of the sessions.", "url": "", "image": "assets/symposium-2026.jpg", "imageAlt": "Murad Hossen Raju at the International Symposium on Community-Driven Planetary Health Education" },
+    { "date": "Nov 2026", "text": "Helped organise the International Symposium on Community-Driven Planetary Health Education in Dhaka (CATA-Earth, co-funded by the European Union), designing the booklet, banners and invitations and running the technical side of the sessions.", "url": "", "image": "symposium-2026.jpg", "imageAlt": "Murad Hossen Raju at the International Symposium on Community-Driven Planetary Health Education" },
     { "date": "Nov 2026", "text": "Book chapter on hospital proximity and dengue detection in Dhaka published by IGI Global (17 November).", "url": "https://doi.org/10.4018/979-8-2600-1368-7.ch011", "image": "", "imageAlt": "" },
     { "date": "Nov 2026", "text": "Paper on trace elements in refined and unrefined edible salt published open access in Frontiers in Sustainable Food Systems.", "url": "https://doi.org/10.3389/fsufs.2026.2007726", "image": "", "imageAlt": "" },
     { "date": "Oct 2026", "text": "Abstract accepted for an oral presentation at MICRO 2026 (Plastic Pollution from Macro to Nano), Cadiz, Spain.", "url": "", "image": "", "imageAlt": "" },

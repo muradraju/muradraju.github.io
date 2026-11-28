@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var DATA_PATH = 'data/content.json';
+  var DATA_PATH = 'content.json';
   var DRAFT_KEY = 'mhr-draft';
   var GH_KEY = 'mhr-gh';
   var TOKEN_KEY = 'mhr-gh-token';
