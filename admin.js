@@ -17,13 +17,17 @@
     ['other', 'Other']
   ];
 
+  var ICONS = [['particle','Microplastic particles'],['element','Element tile'],['curve','Distribution curve'],['network','Network / ML'],['coast','Coast and water'],['pin','Map pin'],['flask','Lab flask'],['grid','Data grid'],['shield','Shield / risk']];
+  var STATUSES = [['Published','Published'],['Under review','Under review'],['Ongoing','Ongoing'],['Completed','Completed'],['Conference','Conference']];
   var TABS = [
     { id: 'profile', label: 'Profile', kind: 'object', path: 'profile',
-      lede: 'Headline, about text and contact details. In the headline, wrap words in *asterisks* to highlight them.',
+      lede: 'Your intro, keywords, about text and contact details.',
       fields: [
         { k: 'name', label: 'Full name' },
-        { k: 'role', label: 'Small line above the headline' },
-        { k: 'headline', label: 'Headline', type: 'textarea', full: true, hint: 'Your name is made bold automatically. *word* adds the highlight.' },
+        { k: 'role', label: 'Role (above your name)' },
+        { k: 'tagline', label: 'Intro text under your name', type: 'textarea', full: true },
+        { k: 'keywords', label: 'Keywords (scrolling strip under the intro)', type: 'lines', hint: 'One per line' },
+        { k: 'affiliations', label: 'Affiliations strip', type: 'lines', hint: 'One per line' },
         { k: 'status', label: 'Status line', full: true, hint: 'Leave empty to hide' },
         { k: 'about', label: 'About paragraphs', type: 'paras', full: true, hint: 'Leave a blank line between paragraphs. The first is shown larger.' },
         { k: 'email', label: 'Email' },
@@ -35,15 +39,15 @@
         { k: 'cv', label: 'CV file', type: 'file', accept: 'application/pdf' }
       ] },
     { id: 'current', label: 'Current positions', kind: 'list', path: 'profile.current', titleKey: 'value', metaKey: 'label',
-      lede: 'The short list under your photo.',
+      lede: 'The Currently box in the About section. A row labelled Based in also sets the place next to your role.',
       blank: { label: '', value: '' },
       fields: [ { k: 'label', label: 'Label', hint: 'For example: Lab' }, { k: 'value', label: 'Text' } ] },
     { id: 'links', label: 'Profile links', kind: 'list', path: 'profile.links', titleKey: 'label',
-      lede: 'The first four also appear under the headline.',
+      lede: 'Shown with icons in the intro and contact sections. Google Scholar, ORCID, ResearchGate, LinkedIn, Facebook and GitHub links get their own icon automatically.',
       blank: { label: 'New link', url: 'https://' },
       fields: [ { k: 'label', label: 'Label' }, { k: 'url', label: 'URL', type: 'url' } ] },
     { id: 'finding', label: 'Key finding', kind: 'object', path: 'finding',
-      lede: 'The highlighted result with the switchable bar. Leave the title empty to hide the whole block.',
+      lede: 'The highlighted result with the switchable ring chart. Leave the title empty to hide the whole block.',
       fields: [
         { k: 'eyebrow', label: 'Label', hint: 'For example: From my BSc thesis' },
         { k: 'title', label: 'Title', type: 'textarea', full: true },
@@ -57,15 +61,38 @@
     { id: 'facts', label: 'Key finding: figures', kind: 'list', path: 'finding.facts', titleKey: 'label', metaKey: 'value',
       blank: { value: '', label: '' },
       fields: [ { k: 'value', label: 'Number' }, { k: 'label', label: 'Label' } ] },
+    { id: 'projects', label: 'Projects', kind: 'list', path: 'projects', titleKey: 'title', metaKey: 'status', addTop: true,
+      lede: 'Project cards with a coloured status. Visitors can filter by status.',
+      blank: { title: '', status: 'Ongoing', theme: '', place: '', year: String(new Date().getFullYear()), text: '', link: '', linkLabel: '' },
+      fields: [
+        { k: 'title', label: 'Title', full: true },
+        { k: 'status', label: 'Status', type: 'select', options: STATUSES },
+        { k: 'year', label: 'Year or period' },
+        { k: 'place', label: 'Place' },
+        { k: 'theme', label: 'Theme' },
+        { k: 'text', label: 'Short description', type: 'textarea', full: true },
+        { k: 'link', label: 'Link (optional)', type: 'url' },
+        { k: 'linkLabel', label: 'Link text', hint: 'For example: Marine Pollution Bulletin' }
+      ] },
+    { id: 'outreach', label: 'Outreach', kind: 'list', path: 'outreach', titleKey: 'title', metaKey: 'date', addTop: true,
+      lede: 'Events, talks and community work. The first item with a photo is shown large.',
+      blank: { date: '', title: '', org: '', text: '', image: '', imageAlt: '' },
+      fields: [
+        { k: 'title', label: 'Title', full: true }, { k: 'date', label: 'Date' }, { k: 'org', label: 'Organiser or host' },
+        { k: 'text', label: 'Description', type: 'textarea', full: true },
+        { k: 'image', label: 'Photo (optional)', type: 'file', accept: 'image/*' }, { k: 'imageAlt', label: 'Photo description' }
+      ] },
+    { id: 'workflow', label: 'Field to policy steps', kind: 'list', path: 'workflow', titleKey: 'title',
+      lede: 'The five-step diagram in the Research section.',
+      blank: { icon: 'grid', title: '', text: '' },
+      fields: [ { k: 'title', label: 'Step name' }, { k: 'icon', label: 'Icon', type: 'select', options: ICONS }, { k: 'text', label: 'Description', type: 'textarea', full: true } ] },
     { id: 'news', label: 'News', kind: 'list', path: 'news', titleKey: 'text', metaKey: 'date', addTop: true,
       lede: 'Newest first. The first few are shown, the rest behind a button (see Settings).',
       blank: { date: '', text: '', url: '', image: '', imageAlt: '' },
       fields: [
         { k: 'date', label: 'Date', hint: 'For example: Jan 2027' },
         { k: 'url', label: 'Link (optional)', type: 'url' },
-        { k: 'text', label: 'Text', type: 'textarea', full: true },
-        { k: 'image', label: 'Photo (optional)', type: 'file', accept: 'image/*' },
-        { k: 'imageAlt', label: 'Photo description' }
+        { k: 'text', label: 'Text', type: 'textarea', full: true }
       ] },
     { id: 'publications', label: 'Publications', kind: 'list', path: 'publications', titleKey: 'title', metaKey: 'type', addTop: true,
       lede: 'Grouped on the site as Published, Under review and Conference. Your name (Raju, M. H.) is bolded automatically. When a manuscript is accepted, change its type and add the DOI.',
@@ -92,9 +119,9 @@
         { k: 'url', label: 'Link', type: 'url', full: true },
         { k: 'text', label: 'Short summary', type: 'textarea', full: true }
       ] },
-    { id: 'interests', label: 'Research interests', kind: 'list', path: 'interests', titleKey: 'title',
-      blank: { title: '', text: '' },
-      fields: [ { k: 'title', label: 'Title', full: true }, { k: 'text', label: 'Description', type: 'textarea', full: true } ] },
+    { id: 'interests', label: 'Research themes', kind: 'list', path: 'interests', titleKey: 'title',
+      blank: { icon: 'particle', title: '', text: '', methods: [] },
+      fields: [ { k: 'title', label: 'Title' }, { k: 'icon', label: 'Icon', type: 'select', options: ICONS }, { k: 'text', label: 'Description', type: 'textarea', full: true }, { k: 'methods', label: 'Method tags', type: 'lines', full: true, hint: 'One per line' } ] },
     { id: 'experience', label: 'Experience', kind: 'list', path: 'experience', titleKey: 'role', metaKey: 'period', addTop: true,
       blank: { role: '', org: '', period: '', bullets: [] },
       fields: [
