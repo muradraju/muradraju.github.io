@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Murad Hossen Raju | Environmental Researcher</title>
+  <meta name="description" content="Murad Hossen Raju, environmental researcher at Noakhali Science and Technology University, Bangladesh. Microplastics, trace elements, probabilistic exposure assessment and explainable machine learning.">
+  <meta property="og:title" content="Murad Hossen Raju | Environmental Researcher">
+  <meta property="og:description" content="Microplastics, trace elements, exposure assessment and explainable machine learning in coastal Bangladesh.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="assets/portrait.jpg">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar" id="top">
+    <div class="wrap bar__in">
+      <a class="bar__name" href="#top" data-bind="name">Murad Hossen Raju</a>
+      <nav class="bar__nav" id="nav" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+        <a class="bar__cv" data-href="cv" href="#" target="_blank" rel="noopener">CV</a>
+      </nav>
+      <button class="bar__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Intro -->
+    <section class="intro wrap" aria-labelledby="headline">
+      <div class="intro__text">
+        <p class="eyebrow" data-bind="role">Environmental Researcher</p>
+        <h1 class="headline" id="headline" data-bind-html="headline"></h1>
+        <p class="status" id="status" hidden><span class="status__dot" aria-hidden="true"></span><span data-bind="status"></span></p>
+        <ul class="intro__links" id="introLinks"></ul>
+      </div>
+      <aside class="intro__side" aria-label="Current positions">
+        <figure class="portrait" id="portrait" hidden>
+          <img id="portraitImg" alt="" width="400" height="500">
+        </figure>
+        <dl class="facts" id="currentList"></dl>
+      </aside>
+    </section>
+
+    <!-- Key finding -->
+    <section class="finding" id="finding" aria-labelledby="findingTitle" hidden>
+      <div class="wrap grid">
+        <p class="row__label" data-bind-finding="eyebrow"></p>
+        <div class="row__body">
+          <h2 class="finding__title" id="findingTitle" data-bind-finding="title"></h2>
+          <p class="finding__text" data-bind-finding="text"></p>
+
+          <div class="metric" role="group" aria-label="Choose a metric">
+            <div class="metric__tabs" id="metricTabs" role="tablist"></div>
+            <div class="metric__chart" id="metricPanel" role="tabpanel" aria-live="polite">
+              <div class="metric__read">
+                <span class="metric__share" id="metricShare">0%</span>
+                <span class="metric__source" id="metricSource"></span>
+              </div>
+              <div class="metric__track" aria-hidden="true">
+                <div class="metric__fill" id="metricFill"></div>
+                <span class="metric__rest" id="metricRest"></span>
+              </div>
+              <div class="metric__scale" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div>
+            </div>
+            <p class="metric__note" data-bind-finding="note"></p>
+          </div>
+
+          <ul class="figures" id="findingFacts"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="row wrap grid" id="about" aria-labelledby="h-about">
+      <h2 class="row__label" id="h-about">About</h2>
+      <div class="row__body prose" id="aboutBody"></div>
+    </section>
+
+    <!-- Research -->
+    <section class="row wrap grid" id="research" aria-labelledby="h-research" data-section="interests">
+      <h2 class="row__label" id="h-research">Research interests</h2>
+      <ol class="row__body interests" id="interestsList"></ol>
+    </section>
+
+    <!-- Publications -->
+    <section class="row wrap grid" id="publications" aria-labelledby="h-pubs" data-section="publications">
+      <h2 class="row__label" id="h-pubs">Publications <span class="count" id="pubCount"></span></h2>
+      <div class="row__body" id="pubGroups"></div>
+    </section>
+
+    <!-- Experience -->
+    <section class="row wrap grid" id="experience" aria-labelledby="h-exp" data-section="experience">
+      <h2 class="row__label" id="h-exp">Experience</h2>
+      <ol class="row__body entries" id="expList"></ol>
+    </section>
+
+    <!-- Education -->
+    <section class="row wrap grid" id="education" aria-labelledby="h-edu" data-section="education">
+      <h2 class="row__label" id="h-edu">Education</h2>
+      <ol class="row__body entries" id="eduList"></ol>
+    </section>
+
+    <!-- News -->
+    <section class="row wrap grid" id="news" aria-labelledby="h-news" data-section="news">
+      <h2 class="row__label" id="h-news">News</h2>
+      <div class="row__body">
+        <ol class="news" id="newsList"></ol>
+        <button class="more" type="button" id="newsMore" hidden>Show all news</button>
+      </div>
+    </section>
+
+    <!-- Writing -->
+    <section class="row wrap grid" id="writing" aria-labelledby="h-writing" data-section="writing">
+      <h2 class="row__label" id="h-writing">Writing</h2>
+      <ol class="row__body writing" id="writingList"></ol>
+    </section>
+
+    <!-- Service -->
+    <section class="row wrap grid" id="service" aria-labelledby="h-service" data-section="leadership">
+      <h2 class="row__label" id="h-service">Service and leadership</h2>
+      <ol class="row__body entries entries--compact" id="leadList"></ol>
+    </section>
+
+    <!-- Skills -->
+    <section class="row wrap grid" id="skills" aria-labelledby="h-skills" data-section="skills">
+      <h2 class="row__label" id="h-skills">Skills</h2>
+      <dl class="row__body skills" id="skillsList"></dl>
+    </section>
+
+    <!-- Contact -->
+    <section class="row row--last wrap grid" id="contact" aria-labelledby="h-contact">
+      <h2 class="row__label" id="h-contact">Contact</h2>
+      <div class="row__body contact">
+        <p class="contact__lead">For collaboration, graduate positions or questions about data, email is the best way to reach me.</p>
+        <a class="contact__email" data-href="mailto" href="#" data-bind="email"></a>
+        <p class="contact__addr" data-bind="affiliation"></p>
+        <p class="contact__addr" id="phoneLine" hidden></p>
+        <ul class="contact__links" id="contactLinks"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>&copy; <span id="year"></span> <span data-bind="name"></span></span>
+    <span id="updated"></span>
+  </footer>
+
+  <noscript><p class="wrap">This site needs JavaScript to show its content. The CV is at assets/Murad_Hossen_Raju_CV.pdf.</p></noscript>
+  <script src="js/main.js"></script>
+</body>
+</html>
